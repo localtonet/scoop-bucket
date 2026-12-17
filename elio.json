@@ -1,18 +1,18 @@
 {
-    "version": "0.2.3",
+    "version": "0.2.4",
     "description": "Terminal and SSH client",
     "homepage": "https://elio.sh",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/localtonet/elio/releases/download/v0.2.3/elio-win-x64.zip",
-            "hash": "dde4976e7d88ccc8d80bc6dc555e7b2b8043201a74c7f485afb6bf1d95a7a600",
-            "extract_dir": "elio-0.2.3-win-x64"
+            "url": "https://github.com/localtonet/elio/releases/download/v0.2.4/elio-win-x64.zip",
+            "hash": "a2f2d013ff0030d43827bb876feab122c55eb9f83fa9f84a0c2364aebee801d9",
+            "extract_dir": "elio-0.2.4-win-x64"
         },
         "arm64": {
-            "url": "https://github.com/localtonet/elio/releases/download/v0.2.3/elio-win-arm64.zip",
-            "hash": "e904ff8f9dc763028ca86077058fc60e4272bf0cfd8ba186a4d1704eca78d176",
-            "extract_dir": "elio-0.2.3-win-arm64"
+            "url": "https://github.com/localtonet/elio/releases/download/v0.2.4/elio-win-arm64.zip",
+            "hash": "f1fe30a41dd486d9dd24caea0c1bf7813ffd4b43d53b27a228382c10c98c0f8b",
+            "extract_dir": "elio-0.2.4-win-arm64"
         }
     },
     "bin": "elio.exe",
